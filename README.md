@@ -210,6 +210,8 @@ MIT License - See LICENSE file for details.
 
 ## References
 
-- [Kubernetes Security](https://kubernetes.io/docs/concepts/security/)
-- [Zero-Trust Security](https://cloud.google.com/kubernetes-engine/docs/concepts/zero-trust)
-- [NIST Zero Trust Architecture](https://nvd.nist.gov/publications/detail/800-207)
+- [Kubernetes Security Documentation](https://kubernetes.io/docs/concepts/security/)
+- [Kubernetes Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/)
+- [Kubernetes Security Checklist](https://kubernetes.io/docs/concepts/security/security-checklist)
+- [NIST Zero Trust Architecture (SP 800-207)](https://nvlpubs.nist.gov/nistpubs/specialpublications/NIST.SP.800-207.pdf)
+- [NIST Zero Trust Implementation Guide (SP 1800-35)](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1800-35.pdf)
